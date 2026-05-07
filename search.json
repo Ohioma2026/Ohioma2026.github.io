@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "About Me",
+    "section": "",
+    "text": "R Programming\nData Visualization\nMicrosoft Excel"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "About Me",
+    "section": "",
+    "text": "R Programming\nData Visualization\nMicrosoft Excel"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\n\nMetropolitan State University of Denver\nMajor: Mathematics\nGPA: 3.3"
+  },
+  {
+    "objectID": "hobbies.html",
+    "href": "hobbies.html",
+    "title": "Hobbies",
+    "section": "",
+    "text": "I love playing League of Legends. My favorite Call of Duty is MWIII"
+  },
+  {
+    "objectID": "hobbies.html#gaming",
+    "href": "hobbies.html#gaming",
+    "title": "Hobbies",
+    "section": "",
+    "text": "I love playing League of Legends. My favorite Call of Duty is MWIII"
+  },
+  {
+    "objectID": "hobbies.html#watching-football",
+    "href": "hobbies.html#watching-football",
+    "title": "Hobbies",
+    "section": "Watching Football",
+    "text": "Watching Football\nI’m a huge football fan. It’s one of my favorite ways to unwind. Go Ravens"
+  },
+  {
+    "objectID": "hobbies.html#music",
+    "href": "hobbies.html#music",
+    "title": "Hobbies",
+    "section": "Music",
+    "text": "Music\nI enjoy listening to music. I heart Riddim I heart Rap\n\n\n\nNightclub Scene"
+  }
+]
